@@ -1,0 +1,8 @@
+{
+  "name": "CloudVault",
+  "description": "Cloud-based file storage and sharing platform with pre-signed uploads, folder organization, expiring share links, and trash recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
